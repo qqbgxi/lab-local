@@ -40,6 +40,7 @@ void Dlg_AddMedicine::on_btn_save_clicked()
     if(m_isAdd)
     {
         emit medicineAdded(info);
+	printf('Added successfully')
     }
     else
     {

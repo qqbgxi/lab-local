@@ -56,11 +56,6 @@ class Net(nn.Module):
         self.fc3 = nn.Linear(84, 10)
 
     def forward(self, x):
-#         x = self.conv1(x)
-#         print("output shape of conv1:", x.size())
-#         x = F.relu(x)
-        
-#         x = self.pool(x)
         
         x = self.pool(F.relu(self.conv1(x)))
         x = self.pool(F.relu(self.conv2(x)))
